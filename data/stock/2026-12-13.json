@@ -1,0 +1,102 @@
+{
+ "date": "2026-12-13",
+ "collected": "2026-12-13 17:57",
+ "headlines": [
+  {
+   "title": "코스피 '삼전닉스' 시총 비중, 7개월 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9DNzc1TmdwdkFQMGJNMWFYaFRzVHRmOHlmeHdqWVhqQWFYVjFzc2NSeUh6dnB6YmUwMmtDVmZiR1pQd1RSZnYtSndrV01wOE9waWc?oc=5",
+   "source": "노컷뉴스",
+   "pub": "2026-12-13T02:28:42.000Z",
+   "summary": "",
+   "n": 6
+  },
+  {
+   "title": "AI 우려에 5000선 위태로운 코스피…오라클·마이크론에 쏠린 눈",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mcGh5R3QzTFNMY29zVzg1OFR0Nmp3RDA2c2pxeGVBdnRaN2ZMT2otb1VEUDlDUXhRa3A4QTFOUGNsTG9rWnZ0LVQ5dmlhU2Zza0o0Xy15bnYwTU5uZ1ZB?oc=5",
+   "source": "뉴스1",
+   "pub": "2026-12-12T21:00:00.000Z",
+   "summary": "",
+   "n": 6
+  },
+  {
+   "title": "[이번주 증시] 반등 시도할 듯...마이크론 실적 주목해야",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5DOUFBWFB4UkZEMEFLTlFxdWNfWmU0S3l5U3k5QnBkNFhFTmowNURUUzJmWC1UdlJWa0ttYXd1VWJ6LXJlbDZDc1NfZkd2NFJtTFB0YzFubVEwSnF1dDlpeEdZTHU0eWZ3bXpGQk50eE41UQ?oc=5",
+   "source": "오피니언뉴스",
+   "pub": "2026-12-13T00:00:00.000Z",
+   "summary": "",
+   "n": 3
+  },
+  {
+   "title": "5000선 턱걸이한 코스피…美 물가·반도체 실적에 촉각[주간증시전망]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPWlNGbGFqU3diRngxbjJYY2F6Z3AtODRTYkhXbE5TMTFNamtRckgzVHllVmZBeU1la3lnVmtXd3FwdzlYVHc1Y3NKemNfdHNDbkJlZDhVR000NmpEbjNYRU8wdmZ1SXU4VUNsamYxSUJaLXN1M2I5SEZ5X05oWElsMA?oc=5",
+   "source": "이데일리",
+   "pub": "2026-12-12T23:54:59.000Z",
+   "summary": "",
+   "n": 3
+  },
+  {
+   "title": "코스피 신규 ETF 4종, 15일 상장…AI 광통신·커버드콜·회사채 포함",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1idzVTQ2tTa2x2LW9EbGVwZ0htWUV3em1lbURWLURZTU9GQ2Y1Q180cm5uNHAzNkZmMXhrMmRmTVJGVl96aWd4NmtiUjQwOXp0d3FEeFFvVDFhOFVGckNQWGpOQkV2MVE?oc=5",
+   "source": "제민일보",
+   "pub": "2026-12-13T03:15:19.000Z",
+   "summary": "",
+   "n": 2
+  },
+  {
+   "title": "2주 연속 ‘검은 금요일’…코스피 반등 열쇠는",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4waXRYQ2tOZTVERy1YM1NsU2dNUmNpZ2xaTWI5Z1hRWDJZSGREMmliMVJrV1Z3WEp0LTZhal9VbUJjT0xOTGZlYWNmOWVTVmh0SEcxWUNJVVgyOW50N0l2eVhla3B1QW0w?oc=5",
+   "source": "JTBC",
+   "pub": "2026-12-13T02:50:15.000Z",
+   "summary": "",
+   "n": 2
+  },
+  {
+   "title": "CES가 당긴 투자 시계… 연말 증시 달군 휴머노이드 ETF",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ieDFfb01tTzdzSk9xbXljM1BHOURlQ0xjZHZLT0RMY3VUOGNzaE5tRlFxRG05OUVVa2JiMVc5dFo0SFZZbVI2SUFSTWRjZHF0R3lLR0cwR3lrT1RvRFRpM2ZjczAwU0hQZnpPU3ln?oc=5",
+   "source": "아시아투데이",
+   "pub": "2026-12-13T08:49:54.000Z",
+   "summary": "",
+   "n": 1
+  },
+  {
+   "title": "美 레버리지 3배 ETF 88% 폭락에도…\"월급 타면 물타기\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jR3BnLVoyTDZBWlVSeUZCWUtidGczeDNJWEd2V0pOZEdzUE9FazRyOWN6SG5ZRm1jWG42MmpHV1lJSkk3SkRSR3pDNVJIRmczYVFFYVlsZzlhQQ?oc=5",
+   "source": "한국경제",
+   "pub": "2026-12-13T08:49:06.000Z",
+   "summary": "",
+   "n": 1
+  },
+  {
+   "title": "\"본전은 찾아야죠\"…11조 날린 서학개미들 몰려간 곳",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3WFBhcV90LWVuaW5JRms0MkxubzJoYkUxZ2JNSGRXMXZEeDZlLVdHZlpBbkhPbGV3bmM4V0ZzcXZ6NGdFb1F5MVloMEpSaE1nLW9pQnduY19Gdw?oc=5",
+   "source": "한국경제",
+   "pub": "2026-12-13T08:48:12.000Z",
+   "summary": "",
+   "n": 1
+  },
+  {
+   "title": "쏙 사라진 내년 1만피 전망 … 그래도 '바·로·반·전' 주목",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zUncwQXJKN0ptSmcyYXZUTVNMSEZ4bFpyNGxCeUFUZU1XZDgwdGtqcWlXZ0pOenotc2pTN3p2dE5RcVUwMk5oUFRkTWZkdkJvMlE?oc=5",
+   "source": "매일경제 마켓",
+   "pub": "2026-12-13T08:27:06.000Z",
+   "summary": "",
+   "n": 1
+  },
+  {
+   "title": "앤트로픽 이어 오픈AI도 상장 채비… 내년 상반기 IPO 추진",
+   "link": "https://biz.chosun.com/it-science/ict/2026/12/13/HSIJTMB3N5EONMFHBKH3WEEZU4/",
+   "source": "조선비즈",
+   "pub": "2026-12-13T08:25:59.000Z",
+   "summary": "",
+   "n": 1
+  },
+  {
+   "title": "한공회 '올해의 기자상'에 한경 최석철 기자",
+   "link": "https://www.hankyung.com/article/2026121366871",
+   "source": "한국경제",
+   "pub": "2026-12-13T08:17:04.000Z",
+   "summary": "",
+   "n": 1
+  }
+ ]
+}
